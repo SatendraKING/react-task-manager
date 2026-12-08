@@ -30,4 +30,4 @@ jobs:
 
       - name: Push Image
         run: |
-        docker push ghcr.io/satendraking/react-task-manager:latest
+         docker push ghcr.io/satendraking/react-task-manager:latest
