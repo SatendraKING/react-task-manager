@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: react-task-manager
+  namespace: react-app
+spec:
+  replicas: 4
+  selector:
+    matchLabels:
+      app: react-task-manager
+  template:
+    metadata:
+      labels:
+        app: react-task-manager
+    spec:
+      containers:
+      - name: react-task-manager
+        image: ghcr.io/satendraking/react-task-manager:v1
+        ports:
+        - containerPort: 80

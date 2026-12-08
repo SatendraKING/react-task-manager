@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: react-task-manager-service
+  namespace: react-app
+spec:
+  selector:
+    app: react-task-manager
+  ports:
+    - port: 80
+      targetPort: 80
+  type: ClusterIP
